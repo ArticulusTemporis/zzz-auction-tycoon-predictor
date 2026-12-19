@@ -1,0 +1,555 @@
+[
+ {
+  "Locationx": 2,
+  "Locationy": 0,
+  "Owner": "t0",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 2,
+  "Locationy": 1,
+  "Owner": "t0",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 0,
+  "Locationy": 0,
+  "Owner": "t1",
+  "ShapeKnown": true,
+  "Quality": "C",
+  "Category": "珠宝饰品",
+  "Name": ""
+ },
+ {
+  "Locationx": 3,
+  "Locationy": 0,
+  "Owner": "t2",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 4,
+  "Locationy": 0,
+  "Owner": "t2",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 7,
+  "Locationy": 0,
+  "Owner": "t3",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 7,
+  "Locationy": 1,
+  "Owner": "t3",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 0,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 0,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 10,
+  "Locationy": 0,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 1,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 1,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 10,
+  "Locationy": 1,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 2,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 2,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 10,
+  "Locationy": 2,
+  "Owner": "t4",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 3,
+  "Locationy": 1,
+  "Owner": "t5",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 3,
+  "Locationy": 2,
+  "Owner": "t5",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 4,
+  "Locationy": 1,
+  "Owner": "t6",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 0,
+  "Locationy": 2,
+  "Owner": "t7",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 2,
+  "Owner": "t8",
+  "ShapeKnown": true,
+  "Quality": "B",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 3,
+  "Owner": "t8",
+  "ShapeKnown": true,
+  "Quality": "B",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 2,
+  "Locationy": 2,
+  "Owner": "t9",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 2,
+  "Locationy": 3,
+  "Owner": "t9",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 4,
+  "Locationy": 2,
+  "Owner": "t10",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 6,
+  "Locationy": 2,
+  "Owner": "t11",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 6,
+  "Locationy": 3,
+  "Owner": "t11",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 3,
+  "Locationy": 3,
+  "Owner": "t12",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 3,
+  "Owner": "t13",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 3,
+  "Owner": "t13",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 4,
+  "Owner": "t13",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 4,
+  "Owner": "t13",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "收藏纪念",
+  "Name": ""
+ },
+ {
+  "Locationx": 10,
+  "Locationy": 3,
+  "Owner": "t14",
+  "ShapeKnown": true,
+  "Quality": "B",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 5,
+  "Owner": "t15",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 2,
+  "Locationy": 5,
+  "Owner": "t16",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 4,
+  "Locationy": 5,
+  "Owner": "t17",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 5,
+  "Owner": "t18",
+  "ShapeKnown": true,
+  "Quality": "B",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 5,
+  "Owner": "t19",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 6,
+  "Owner": "t19",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 6,
+  "Owner": "t20",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 2,
+  "Locationy": 6,
+  "Owner": "t20",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 7,
+  "Owner": "t20",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 2,
+  "Locationy": 7,
+  "Owner": "t20",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 6,
+  "Owner": "t21",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 6,
+  "Locationy": 7,
+  "Owner": "t22",
+  "ShapeKnown": true,
+  "Quality": "B",
+  "Category": "珠宝饰品",
+  "Name": ""
+ },
+ {
+  "Locationx": 3,
+  "Locationy": 7,
+  "Owner": "t23",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 7,
+  "Owner": "t24",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 7,
+  "Owner": "t24",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 10,
+  "Locationy": 7,
+  "Owner": "t25",
+  "ShapeKnown": true,
+  "Quality": "C",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 8,
+  "Owner": "t26",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 1,
+  "Locationy": 9,
+  "Owner": "t26",
+  "ShapeKnown": true,
+  "Quality": "S",
+  "Category": "音像文件",
+  "Name": ""
+ },
+ {
+  "Locationx": 5,
+  "Locationy": 8,
+  "Owner": "t27",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 6,
+  "Locationy": 8,
+  "Owner": "t28",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 7,
+  "Locationy": 8,
+  "Owner": "t29",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 8,
+  "Locationy": 8,
+  "Owner": "t29",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 9,
+  "Locationy": 8,
+  "Owner": "t30",
+  "ShapeKnown": true,
+  "Quality": "A",
+  "Category": "工业物资",
+  "Name": ""
+ },
+ {
+  "Locationx": 0,
+  "Locationy": 9,
+  "Owner": "t31",
+  "ShapeKnown": false,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": 3,
+  "Locationy": 9,
+  "Owner": "t32",
+  "ShapeKnown": true,
+  "Quality": "",
+  "Category": "日用服饰",
+  "Name": ""
+ },
+ {
+  "Locationx": "",
+  "Locationy": "",
+  "Owner": "",
+  "ShapeKnown": false,
+  "Quality": "",
+  "Category": "",
+  "Name": "",
+  "Conditioncell": 6,
+  "Averageprice": 131375
+ },
+ {
+  "Locationx": "",
+  "Locationy": "",
+  "Owner": "",
+  "ShapeKnown": false,
+  "Quality": "",
+  "Category": "战术装备",
+  "Name": "",
+  "Averageprice": 141500
+ },
+ {
+  "Locationx": "",
+  "Locationy": "",
+  "Owner": "",
+  "ShapeKnown": false,
+  "Quality": "S",
+  "Category": "",
+  "Name": "",
+  "Totalcell": 32
+ }
+]

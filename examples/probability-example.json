@@ -1,0 +1,28 @@
+{
+ "venue": "rich",
+ "reveals": [
+  {
+   "name": "封存资料·黑水基地"
+  },
+  {
+   "q": "S",
+   "c": "音像文件",
+   "w": 2,
+   "h": 2
+  }
+ ],
+ "clues": [
+  {
+   "type": "qualityValue",
+   "quality": "S",
+   "value": 3860000
+  },
+  {
+   "type": "categoryCount",
+   "category": "音像文件",
+   "value": 2
+  }
+ ],
+ "unit": 500000,
+ "sims": 20000
+}
